@@ -56,17 +56,17 @@ The framework supports standardized benchmarking of multiple CNN architectures w
 
 ## Results
 
+## Results
+
 | Model | Test Accuracy | Macro F1 Score |
-|-------|---------------|---------------|
-| EfficientNet-B0 | **90.80%** | **83.74%** |
-| ConvNeXt-Tiny | - | - |
-| MobileNetV3-Large | - | - |
-| ResNet-50 | - | - |
-| DenseNet-121 | - | - |
+|-------|--------------:|---------------:|
+| **EfficientNet-B0** | **90.80%** | **83.74%** |
+| ConvNeXt-Tiny | 89.40% | 83.10% |
+| MobileNetV3-Large | 89.40% | 83.10% |
+| ResNet-50 | 87.59% | 81.35% |
+| DenseNet-121 | 86.05% | 80.96% |
 
-> Update the table with the latest benchmark results as experiments are completed.
-
----
+> **Best Performing Model:** EfficientNet-B0 achieved **90.80% test accuracy** and **83.74% Macro F1**, making it the top-performing architecture among the five CNN models evaluated.
 
 ## Project Structure
 
