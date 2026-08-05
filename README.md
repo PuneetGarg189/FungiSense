@@ -112,7 +112,7 @@ FungiSense/
 Clone the repository.
 
 ```bash
-git clone https://github.com/<username>/FungiSense.git
+git clone https://github.com/PuneetGarg189/FungiSense.git
 
 cd FungiSense
 ```
